@@ -3,3 +3,4 @@
 - [ciphers](https://github.com/deemru/Chromium-Gost/wiki/ciphers)
 - [tlsmode](https://github.com/deemru/Chromium-Gost/wiki/tlsmode)
 - [verifymode](https://github.com/deemru/Chromium-Gost/wiki/verifymode)
+- [skip‐bundled‐plugin](https://github.com/deemru/Chromium-Gost/wiki/skip‐bundled‐plugin)
