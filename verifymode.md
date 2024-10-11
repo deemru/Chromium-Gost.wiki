@@ -5,3 +5,5 @@
 • 2 - в потоке verify( online )
 • 1 - синхронно verify( online )
 ```
+
+Например: `chrome --verifymode=1`
