@@ -4,3 +4,4 @@
 - [tlsmode](https://github.com/deemru/Chromium-Gost/wiki/tlsmode)
 - [verifymode](https://github.com/deemru/Chromium-Gost/wiki/verifymode)
 - [skip‐bundled‐plugin](https://github.com/deemru/Chromium-Gost/wiki/skip‐bundled‐plugin)
+- [skip‐bundled‐gosuslugi](https://github.com/deemru/Chromium-Gost/wiki/skip‐bundled‐gosuslugi)
