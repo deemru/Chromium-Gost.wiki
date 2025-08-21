@@ -5,4 +5,5 @@
 - [verifymode](https://github.com/deemru/Chromium-Gost/wiki/verifymode)
 - [skip‐bundled‐plugin](https://github.com/deemru/Chromium-Gost/wiki/skip‐bundled‐plugin)
 - [skip‐bundled‐gosuslugi](https://github.com/deemru/Chromium-Gost/wiki/skip‐bundled‐gosuslugi)
+- [skip‐bundled‐gosplugin](https://github.com/deemru/Chromium-Gost/wiki/skip‐bundled‐gosplugin)
 - [issuersfilter](https://github.com/deemru/Chromium-Gost/wiki/issuersfilter)
