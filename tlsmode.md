@@ -8,3 +8,8 @@
 ```
 
 Например: `chrome --tlsmode=1`
+
+---
+
+В версии [148.0.7778.265](https://github.com/deemru/Chromium-Gost/releases/tag/148.0.7778.265) при отсутствии опции `tlsmode` в командной строке работает режим, который в дополнение к функционалу `по умолчанию` описанному выше также предпочитает наиболее совместимые версии TLS:
+- https://github.com/deemru/Chromium-Gost/blob/59b4e6ab18f99055cb866b54627a3bf7b2c8d926/src/gostssl.cpp#L158-L160
